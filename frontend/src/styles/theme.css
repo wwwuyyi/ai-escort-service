@@ -808,3 +808,9 @@ body.a11y-large .hero-art .ecg-line {
   width: 100% !important;
   height: 200px !important;
 }
+
+/* 适老化模式：hero 内联标签不被 flex 拉伸（仅修视觉，不改默认模式） */
+body.a11y-large .hero-eyebrow {
+  align-self: flex-start !important;
+  width: fit-content !important;
+}
